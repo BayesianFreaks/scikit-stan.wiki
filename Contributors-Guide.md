@@ -6,7 +6,7 @@ You will need your own fork to work on the code and connect your repository to t
 ```
 git clone git@github.com:your-username/scikit-stan.git
 cd scikit-stan
-git remote add upstream git://github.com/BayesianFreaks/scikit-stan.git
+git remote add upstream git@github.com:BayesianFreaks/scikit-stan.git
 ```
 
 ### Python3 environment
