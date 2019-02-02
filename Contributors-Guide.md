@@ -10,7 +10,7 @@ $ git remote add upstream git@github.com:BayesianFreaks/scikit-stan.git
 ```
 
 ### Python3 environment
-
+We don't support Python2. You will set up only Python3 environment.
 TBD
 
 ## Join our mailing list
