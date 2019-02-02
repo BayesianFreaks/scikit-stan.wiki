@@ -15,3 +15,8 @@ TBD
 
 ## Join our mailing list
 TBD
+
+## Documentation
+If you'd like to improve the documentation you can edit and send pull request.
+1. The documentation source files  
+https://github.com/BayesianFreaks/scikit-stan/tree/master/docs
